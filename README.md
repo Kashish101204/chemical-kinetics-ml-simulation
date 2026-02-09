@@ -126,5 +126,33 @@ Below is a sample concentration vs time curve generated from the simulator:
 ## How to Run the Project
 
 1. Open the notebook in **Google Colab**
-2. Install dependencies:
+2. Install dependencies: pip install numpy pandas scikit-learn scipy matplotlib seaborn
+
+3. Run all cells sequentially
+
+---
+
+## Future Improvements
+
+- Multi-step reaction modelling  
+- Temperature dependence using Arrhenius Equation  
+- Noise injection for realistic datasets  
+- Deep Learning approaches  
+- Hyperparameter tuning  
+
+---
+
+## Author
+**Kashish Gupta**
+
+---
+
+## License
+This project is created for **Academic and Educational Purposes**.
+
+---
+
+## Conclusion
+This project highlights the effectiveness of combining **Simulation + Data Science + Machine Learning** to solve scientific prediction problems and demonstrates how synthetic data generation can replace costly real-world experimentation.
+
 
